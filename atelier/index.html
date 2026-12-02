@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Atelier Design d'Intérieur 3 mois — Choisis ta formule | DECOBA Design</title>
-<meta name="description" content="Atelier design d'intérieur 3 mois : formule échelonnée dès 48 500 F CFA (environ 74 €) ou accès complet à 140 000 F CFA (environ 213 €). Paiement sécurisé, accès immédiat." />
+<meta name="description" content="Atelier design d'intérieur 3 mois : formule échelonnée dès 48 500 F CFA (73 €) ou accès complet à 140 000 F CFA (213 €). Paiement sécurisé, accès immédiat." />
 <link rel="icon" type="image/png" href="../img/logo-officiel.png" />
 <meta name="theme-color" content="#0E0C0B" />
 <meta property="og:type" content="website" />
@@ -70,6 +70,11 @@ h1 .accent{color:var(--brand)}
 .buy.primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
 .buy.ghost{background:transparent;color:var(--cream);border:1px solid rgba(247,244,239,.38)}
 .buy.ghost:hover{background:rgba(247,244,239,.09);transform:translateY(-2px)}
+.buy{flex-direction:column;gap:3px;text-align:center}
+.buy .b-sub{font-size:.74rem;font-weight:600;opacity:.78;letter-spacing:.01em}
+.buy.card{background:var(--cream);color:var(--ink)}
+.buy.card:hover{background:#fff;transform:translateY(-2px)}
+.pay{display:flex;flex-direction:column;gap:10px;margin-top:4px}
 
 .trust{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;font-size:.8rem;color:var(--dim);font-weight:600;margin-top:8px}
 .note{font-size:.78rem;color:#8C837A;font-weight:500}
@@ -104,16 +109,19 @@ h1 .accent{color:var(--brand)}
           <span class="cur">F CFA</span>
         </div>
         <div class="price-eur">
-          <span class="old">152 €</span>
-          <span>≈ 74 €</span>
-          <span class="cur">en euros</span>
+          <span class="old">152&nbsp;€</span>
+          <span>73&nbsp;€</span>
+          <span class="cur">par carte</span>
         </div>
         <ul>
           <li><span class="ck">&#10003;</span> Accès à l'atelier 3 mois</li>
           <li><span class="ck">&#10003;</span> Inscription + livret inclus</li>
           <li><span class="ck">&#10003;</span> Étale ton paiement</li>
         </ul>
-        <a class="buy ghost" href="https://lxxtdsbe.mychariow.shop/prd_5wy0dn" target="_blank" rel="noopener">Choisir cette formule</a>
+        <div class="pay">
+          <a class="buy card" href="https://www.paypal.com/ncp/payment/PLB-YSPDLNDHKMAT" target="_blank" rel="noopener"><span>Payer le premier versement de 73&nbsp;€</span><span class="b-sub">Carte bancaire · PayPal</span></a>
+          <a class="buy ghost" href="https://lxxtdsbe.mychariow.shop/prd_5wy0dn" target="_blank" rel="noopener"><span>Payer 48&nbsp;500&nbsp;F&nbsp;CFA</span><span class="b-sub">Mobile Money ou carte · Chariow</span></a>
+        </div>
       </div>
 
       <div class="plan best">
@@ -126,16 +134,19 @@ h1 .accent{color:var(--brand)}
           <span class="cur">F CFA</span>
         </div>
         <div class="price-eur">
-          <span class="old">457 €</span>
-          <span>≈ 213 €</span>
-          <span class="cur">en euros</span>
+          <span class="old">457&nbsp;€</span>
+          <span>213&nbsp;€</span>
+          <span class="cur">par carte</span>
         </div>
         <ul>
           <li><span class="ck">&#10003;</span> Accès complet aux 3 mois</li>
           <li><span class="ck">&#10003;</span> Tout le programme inclus</li>
           <li><span class="ck">&#10003;</span> Aucun paiement à suivre</li>
         </ul>
-        <a class="buy primary" href="https://lxxtdsbe.mychariow.shop/prd_hdjo1p" target="_blank" rel="noopener">Choisir cette formule</a>
+        <div class="pay">
+          <a class="buy primary" href="https://www.paypal.com/ncp/payment/PLB-ZZE68JAAHNKW" target="_blank" rel="noopener"><span>Payer en une fois 213&nbsp;€</span><span class="b-sub">Carte bancaire · PayPal</span></a>
+          <a class="buy ghost" href="https://lxxtdsbe.mychariow.shop/prd_hdjo1p" target="_blank" rel="noopener"><span>Payer 140&nbsp;000&nbsp;F&nbsp;CFA</span><span class="b-sub">Mobile Money ou carte · Chariow</span></a>
+        </div>
       </div>
     </div>
 
@@ -144,8 +155,7 @@ h1 .accent{color:var(--brand)}
       <span>&#9889; Accès immédiat</span>
       <span>&#127891; Atelier 3 mois</span>
     </div>
-    <div class="note">Paiement traité par Chariow · Mobile Money &amp; carte bancaire acceptés.</div>
-    <div class="note">Prix en euros donnés à titre indicatif (1 € = 655,957 F CFA).</div>
+    <div class="note">En euros : paiement par carte bancaire via PayPal. En F CFA : paiement via Chariow, Mobile Money ou carte bancaire.</div>
   </div>
 </main>
 </body>
