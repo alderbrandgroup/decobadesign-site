@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <script>document.documentElement.className+=' js';</script>
 <title>Portfolio — DECOBA Design</title>
-<meta name="description" content="Portfolio DECOBA Design, édition atelier : cinq intérieurs du studio, deux projets d’architecture et six études de conception." />
+<meta name="description" content="Portfolio DECOBA Design, édition atelier : les bureaux CARE, cinq intérieurs du studio, deux projets d’architecture et six études de conception." />
 <!-- Page à partager par lien : non référencée par les moteurs de recherche -->
 <meta name="robots" content="noindex, nofollow, noimageindex" />
 <link rel="canonical" href="https://decobadesign.com/portfolio/" />
@@ -16,7 +16,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="DECOBA Design" />
 <meta property="og:title" content="Portfolio — DECOBA Design" />
-<meta property="og:description" content="Architecture et intérieurs. Cinq intérieurs, deux projets d’architecture et six études de conception." />
+<meta property="og:description" content="Architecture et intérieurs. Les bureaux CARE, cinq intérieurs, deux projets d’architecture et six études de conception." />
 <meta property="og:image" content="https://decobadesign.com/portfolio/img/partage.jpg?v=2" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
@@ -24,7 +24,7 @@
 <meta property="og:locale" content="fr_FR" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Portfolio — DECOBA Design" />
-<meta name="twitter:description" content="Architecture et intérieurs. Cinq intérieurs, deux projets d’architecture et six études de conception." />
+<meta name="twitter:description" content="Architecture et intérieurs. Les bureaux CARE, cinq intérieurs, deux projets d’architecture et six études de conception." />
 <meta name="twitter:image" content="https://decobadesign.com/portfolio/img/partage.jpg?v=2" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -238,6 +238,17 @@ body.toc-open .burg::after{top:3.75px;transform:rotate(-45deg)}
 .detail{margin-top:auto;padding-top:34px}
 .detail .ph{aspect-ratio:239/157}
 .bld-panel .note{margin-top:22px}
+/* Bureaux CARE — salles de réunion */
+.care-lead{color:var(--taupe);margin:-6px 0 clamp(28px,5vh,48px)}
+.g-care{display:grid;grid-template-columns:minmax(0,1.48fr) minmax(0,1fr);gap:clamp(16px,1.6vw,24px);align-items:start}
+.care-plan .dw{background:#D9D9D9}
+.care-plan .tag{margin-top:12px}
+.care-rooms{display:grid;gap:clamp(16px,1.6vw,24px)}
+.care-rooms .ph{aspect-ratio:366/208}
+.pin{position:absolute;z-index:3;width:28px;height:28px;margin:-14px 0 0 -14px;border-radius:50%;background:#fff;border:1px solid var(--rust);
+  color:var(--rust);font:600 .78rem/26px var(--sans);text-align:center;pointer-events:none}
+.care-rooms .pin{left:32px;top:32px}
+@media (max-width:900px){.g-care{grid-template-columns:1fr}}
 /* Architecture — planches */
 .plate{position:relative;background:#DED4C7;padding:clamp(28px,6vh,64px) 0}
 .plate-bg{position:absolute!important;top:0;bottom:0;right:0;width:65%}
@@ -484,25 +495,26 @@ body.toc-open .toc-foot{transition-delay:.2s}
   <div class="toc-in">
     <div class="toc-col">
       <p class="k">I</p><p class="t">Architecture intérieure</p>
-      <a href="#nacre">Intérieur Nacre<b>01</b></a>
-      <a href="#cannelle">Intérieur Cannelle<b>02</b></a>
-      <a href="#ambre">Séjour Ambre<b>03</b></a>
-      <a href="#graphite">Intérieur Graphite<b>04</b></a>
-      <a href="#cacao">Intérieur Cacao<b>05</b></a>
+      <a href="#care">Bureaux CARE<b>01</b></a>
+      <a href="#nacre">Intérieur Nacre<b>02</b></a>
+      <a href="#cannelle">Intérieur Cannelle<b>03</b></a>
+      <a href="#ambre">Séjour Ambre<b>04</b></a>
+      <a href="#graphite">Intérieur Graphite<b>05</b></a>
+      <a href="#cacao">Intérieur Cacao<b>06</b></a>
     </div>
     <div class="toc-col">
       <p class="k">II</p><p class="t">Architecture</p>
-      <a href="#logements">Immeuble de logements<b>06</b></a>
-      <a href="#polyclinique">Polyclinique<b>07</b></a>
+      <a href="#logements">Immeuble de logements<b>07</b></a>
+      <a href="#polyclinique">Polyclinique<b>08</b></a>
     </div>
     <div class="toc-col">
       <p class="k">III</p><p class="t">Études de conception</p>
-      <a href="#palmes">Villa des Palmes<b>08</b></a>
-      <a href="#patio">Maison Patio<b>09</b></a>
-      <a href="#sable">Appartement Sable<b>10</b></a>
-      <a href="#sauge">Cuisine Sauge<b>11</b></a>
-      <a href="#reflets">Suite Reflets<b>12</b></a>
-      <a href="#terre">Terre d’Eau<b>13</b></a>
+      <a href="#palmes">Villa des Palmes<b>09</b></a>
+      <a href="#patio">Maison Patio<b>10</b></a>
+      <a href="#sable">Appartement Sable<b>11</b></a>
+      <a href="#sauge">Cuisine Sauge<b>12</b></a>
+      <a href="#reflets">Suite Reflets<b>13</b></a>
+      <a href="#terre">Terre d’Eau<b>14</b></a>
     </div>
     <div class="toc-foot">
       <a href="#couverture">Couverture</a><a href="#visite">Visite virtuelle</a><a href="#matieres">Matières</a><a href="#contact">Contact</a><a href="/">decobadesign.com</a>
@@ -559,15 +571,16 @@ body.toc-open .toc-foot{transition-delay:.2s}
     </div>
     <div class="somm-cols">
       <div class="somm-col">
-        <a class="somm-img" href="#ch1" aria-label="Architecture intérieure"><div class="ph"><img src="/portfolio/img/cannelle-a.jpg" width="824" height="1106" alt="" loading="lazy" decoding="async" style="object-position:50% 45%"></div></a>
+        <a class="somm-img" href="#ch1" aria-label="Architecture intérieure"><div class="ph"><img src="/portfolio/img/care-hall-768.jpg" width="768" height="576" alt="" loading="lazy" decoding="async" style="object-position:50% 45%"></div></a>
         <h3 class="t rv"><span class="ro">I</span>Architecture intérieure</h3>
         <span class="rule"></span>
         <ol class="somm-list">
-          <li class="rv"><a href="#nacre">Intérieur Nacre<b>01</b></a></li>
-          <li class="rv"><a href="#cannelle">Intérieur Cannelle<b>02</b></a></li>
-          <li class="rv"><a href="#ambre">Séjour Ambre<b>03</b></a></li>
-          <li class="rv"><a href="#graphite">Intérieur Graphite<b>04</b></a></li>
-          <li class="rv"><a href="#cacao">Intérieur Cacao<b>05</b></a></li>
+          <li class="rv"><a href="#care">Bureaux CARE<b>01</b></a></li>
+          <li class="rv"><a href="#nacre">Intérieur Nacre<b>02</b></a></li>
+          <li class="rv"><a href="#cannelle">Intérieur Cannelle<b>03</b></a></li>
+          <li class="rv"><a href="#ambre">Séjour Ambre<b>04</b></a></li>
+          <li class="rv"><a href="#graphite">Intérieur Graphite<b>05</b></a></li>
+          <li class="rv"><a href="#cacao">Intérieur Cacao<b>06</b></a></li>
         </ol>
       </div>
       <div class="somm-col">
@@ -575,8 +588,8 @@ body.toc-open .toc-foot{transition-delay:.2s}
         <h3 class="t rv"><span class="ro">II</span>Architecture</h3>
         <span class="rule"></span>
         <ol class="somm-list">
-          <li class="rv"><a href="#logements">Immeuble de logements<b>06</b></a></li>
-          <li class="rv"><a href="#polyclinique">Polyclinique<b>07</b></a></li>
+          <li class="rv"><a href="#logements">Immeuble de logements<b>07</b></a></li>
+          <li class="rv"><a href="#polyclinique">Polyclinique<b>08</b></a></li>
         </ol>
       </div>
       <div class="somm-col">
@@ -584,12 +597,12 @@ body.toc-open .toc-foot{transition-delay:.2s}
         <h3 class="t rv"><span class="ro">III</span>Études de conception</h3>
         <span class="rule"></span>
         <ol class="somm-list">
-          <li class="rv"><a href="#palmes">Villa des Palmes<b>08</b></a></li>
-          <li class="rv"><a href="#patio">Maison Patio<b>09</b></a></li>
-          <li class="rv"><a href="#sable">Appartement Sable<b>10</b></a></li>
-          <li class="rv"><a href="#sauge">Cuisine Sauge<b>11</b></a></li>
-          <li class="rv"><a href="#reflets">Suite Reflets<b>12</b></a></li>
-          <li class="rv"><a href="#terre">Terre d’Eau<b>13</b></a></li>
+          <li class="rv"><a href="#palmes">Villa des Palmes<b>09</b></a></li>
+          <li class="rv"><a href="#patio">Maison Patio<b>10</b></a></li>
+          <li class="rv"><a href="#sable">Appartement Sable<b>11</b></a></li>
+          <li class="rv"><a href="#sauge">Cuisine Sauge<b>12</b></a></li>
+          <li class="rv"><a href="#reflets">Suite Reflets<b>13</b></a></li>
+          <li class="rv"><a href="#terre">Terre d’Eau<b>14</b></a></li>
         </ol>
       </div>
     </div>
@@ -601,7 +614,46 @@ body.toc-open .toc-foot{transition-delay:.2s}
   <div class="wrap chap-in">
     <span class="chap-n rv">I</span>
     <h2 class="t chap-t rv">Architecture intérieure</h2>
-    <p class="chap-s rv">Cinq intérieurs</p>
+    <p class="chap-s rv">Bureaux et cinq intérieurs</p>
+  </div>
+</section>
+
+<!-- Bureaux CARE -->
+<article class="cv0" id="care" data-now="I — Architecture intérieure">
+  <div class="ph cv0-img" data-zoom data-par data-full="/portfolio/img/care-salon-1536.jpg" data-cap="Bureaux CARE — le salon d’accueil">
+    <img src="/portfolio/img/care-salon-1536.jpg" srcset="/portfolio/img/care-salon-768.jpg 768w, /portfolio/img/care-salon-1536.jpg 1536w" sizes="100vw" width="1536" height="864" alt="Bureaux CARE, le salon d’accueil devant la bibliothèque" loading="lazy" decoding="async" style="object-position:50% 57%">
+  </div>
+  <div class="wrap cv0-meta">
+    <div><p class="num rv">01<span> / 14</span></p><p class="k rv">Architecture intérieure<span class="sl">/</span>Perspectives 3D</p><h2 class="t xl rv">Bureaux CARE</h2></div>
+    <div><p class="lead rv">À l’accueil, une bibliothèque en bois et une paroi vitrée encadrent le salon. Les visiteurs peuvent y patienter à l’écart du passage vers les salles de réunion.</p></div>
+  </div>
+</article>
+<article class="bld" id="care-hall" data-now="I — Architecture intérieure">
+  <div class="ph" data-zoom data-par data-full="/portfolio/img/care-hall-1448.jpg" data-cap="Bureaux CARE — le hall vitré">
+    <img src="/portfolio/img/care-hall-1448.jpg" srcset="/portfolio/img/care-hall-768.jpg 768w, /portfolio/img/care-hall-1448.jpg 1448w" sizes="(max-width:900px) 100vw, 70vw" width="1448" height="1086" alt="Bureaux CARE, le hall vitré et son rail de spots" loading="lazy" decoding="async" style="object-position:82% 50%">
+  </div>
+  <div class="bld-panel">
+    <p class="k rv">Bureaux CARE<span class="sl">/</span>Accueil</p>
+    <h2 class="t rv">Le hall vitré</h2>
+    <span class="rule"></span>
+    <p class="txt rv">Un rail de spots longe les cloisons vitrées. Leurs montants fins reprennent le rythme des travées de la bibliothèque, dessinée sur mesure pour le salon.</p>
+    <figure class="detail"><div class="ph" data-zoom data-full="/portfolio/img/care-biblio-1536.jpg"><img src="/portfolio/img/care-biblio-768.jpg" width="768" height="432" alt="Bureaux CARE — la bibliothèque du salon" loading="lazy" decoding="async" style="object-position:77% 50%"></div><figcaption class="rv">La bibliothèque du salon</figcaption></figure>
+  </div>
+</article>
+<section class="sheet" data-now="I — Architecture intérieure">
+  <div class="wrap">
+    <header class="sh-head"><p class="k rv">Bureaux CARE<span class="sl">/</span>Organisation des espaces</p><h3 class="t rv">Les salles de réunion</h3><span class="rule"></span></header>
+    <p class="lead care-lead rv">Dans chaque salle, les tables sur roulettes forment un U ouvert vers l’écran. Le centre reste libre pour les présentations.</p>
+    <div class="g-care">
+      <figure class="care-plan">
+        <div class="dw" data-zoom data-cap="Bureaux CARE — vue d’ensemble des salles de réunion"><img src="/portfolio/img/care-axono.jpg" width="866" height="647" alt="Bureaux CARE — vue d’ensemble, salles de réunion A et B" loading="lazy" decoding="async"><span class="pin" style="left:30.8%;top:50.1%" aria-hidden="true">A</span><span class="pin" style="left:58.8%;top:63.7%" aria-hidden="true">B</span></div>
+        <figcaption class="tag">Vue d’ensemble</figcaption>
+      </figure>
+      <div class="care-rooms">
+        <figure><div class="ph" data-zoom data-full="/portfolio/img/care-salle-a-1536.jpg" data-cap="Bureaux CARE — salle de réunion A"><img src="/portfolio/img/care-salle-a-768.jpg" srcset="/portfolio/img/care-salle-a-768.jpg 768w, /portfolio/img/care-salle-a-1536.jpg 1536w" sizes="(max-width:900px) 100vw, 38vw" width="1536" height="864" alt="Bureaux CARE — salle de réunion A" loading="lazy" decoding="async"><span class="pin" aria-hidden="true">A</span></div></figure>
+        <figure><div class="ph" data-zoom data-full="/portfolio/img/care-salle-b-1536.jpg" data-cap="Bureaux CARE — salle de réunion B"><img src="/portfolio/img/care-salle-b-768.jpg" srcset="/portfolio/img/care-salle-b-768.jpg 768w, /portfolio/img/care-salle-b-1536.jpg 1536w" sizes="(max-width:900px) 100vw, 38vw" width="1536" height="864" alt="Bureaux CARE — salle de réunion B" loading="lazy" decoding="async"><span class="pin" aria-hidden="true">B</span></div></figure>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -612,7 +664,7 @@ body.toc-open .toc-foot{transition-delay:.2s}
       <figcaption class="rv">Le canapé d’angle et les deux miroirs</figcaption>
     </figure>
     <div class="int-body">
-      <p class="num rv">01<span> / 13</span></p>
+      <p class="num rv">02<span> / 14</span></p>
       <p class="k rv">Architecture intérieure</p>
       <h2 class="t rv">Intérieur Nacre</h2>
       <p class="type rv">Séjour et salle à manger</p>
@@ -629,7 +681,7 @@ body.toc-open .toc-foot{transition-delay:.2s}
 <article class="pg sand" id="cannelle" data-now="I — Architecture intérieure">
   <div class="wrap">
     <div class="b-head">
-      <div><p class="num rv">02<span> / 13</span></p><p class="k rv">Architecture intérieure</p><h2 class="t rv" style="margin-top:10px">Intérieur Cannelle</h2></div>
+      <div><p class="num rv">03<span> / 14</span></p><p class="k rv">Architecture intérieure</p><h2 class="t rv" style="margin-top:10px">Intérieur Cannelle</h2></div>
       <p class="txt rv">Le linge de lit terre cuite et les panneaux à motifs de feuillage donnent sa couleur à la chambre. Le salon se découvre à travers un claustra en bois.</p>
     </div>
     <div class="trio">
@@ -647,7 +699,7 @@ body.toc-open .toc-foot{transition-delay:.2s}
       <figcaption class="rv">Le séjour sous les suspensions ambrées</figcaption>
     </figure>
     <div class="int-body">
-      <p class="num rv">03<span> / 13</span></p>
+      <p class="num rv">04<span> / 14</span></p>
       <p class="k rv">Architecture intérieure</p>
       <h2 class="t rv">Séjour Ambre</h2>
       <p class="type rv">Salon et cuisine ouverte</p>
@@ -664,7 +716,7 @@ body.toc-open .toc-foot{transition-delay:.2s}
 <article class="pg dark" id="graphite" data-now="I — Architecture intérieure">
   <div class="wrap">
     <div class="b-head">
-      <div><p class="num rv">04<span> / 13</span></p><p class="k rv">Architecture intérieure</p><h2 class="t rv" style="margin-top:10px">Intérieur Graphite</h2></div>
+      <div><p class="num rv">05<span> / 14</span></p><p class="k rv">Architecture intérieure</p><h2 class="t rv" style="margin-top:10px">Intérieur Graphite</h2></div>
       <p class="txt rv" style="color:#E1DAD0">Un filet lumineux dessine le contour du plafond du salon. Au coin repas, les chaises gris foncé ancrent la table devant un mur ponctué de petites niches.</p>
     </div>
     <div class="trio">
@@ -682,7 +734,7 @@ body.toc-open .toc-foot{transition-delay:.2s}
       <figcaption class="rv">Le comptoir prolonge la cuisine</figcaption>
     </figure>
     <div class="int-body">
-      <p class="num rv">05<span> / 13</span></p>
+      <p class="num rv">06<span> / 14</span></p>
       <p class="k rv">Architecture intérieure</p>
       <h2 class="t rv">Intérieur Cacao</h2>
       <p class="type rv">Cuisine, séjour et salle d’eau</p>
@@ -710,12 +762,13 @@ body.toc-open .toc-foot{transition-delay:.2s}
     <img src="/portfolio/img/logements-1536.jpg" srcset="/portfolio/img/logements-768.jpg 768w, /portfolio/img/logements-1536.jpg 1536w" sizes="(max-width:900px) 100vw, 70vw" width="1536" height="1024" alt="Immeuble de logements, perspective" loading="lazy" decoding="async" style="object-position:48% 50%">
   </div>
   <div class="bld-panel">
-    <p class="num rv">06<span> / 13</span></p>
+    <p class="num rv">07<span> / 14</span></p>
     <p class="k rv">Architecture<span class="sl">/</span>Habitat collectif</p>
     <h2 class="t rv">Immeuble de<br>logements</h2>
     <span class="rule"></span>
     <p class="txt rv">Les balcons soulignent chaque étage. Côté rue, le socle vitré laisse voir la profondeur du rez-de-chaussée.</p>
     <figure class="detail"><div class="ph" data-zoom><img src="/portfolio/img/logements-detail.jpg" width="582" height="872" alt="Immeuble de logements — détail de façade" loading="lazy" decoding="async" style="object-position:50% 36%"></div><figcaption class="rv">Détail de façade</figcaption></figure>
+    <p class="note rv">Vue principale en perspective</p>
   </div>
 </article>
 
@@ -743,12 +796,13 @@ body.toc-open .toc-foot{transition-delay:.2s}
     <img src="/portfolio/img/polyclinique-1536.jpg" srcset="/portfolio/img/polyclinique-768.jpg 768w, /portfolio/img/polyclinique-1536.jpg 1536w" sizes="(max-width:900px) 100vw, 70vw" width="1536" height="1024" alt="Polyclinique, perspective" loading="lazy" decoding="async" style="object-position:48% 50%">
   </div>
   <div class="bld-panel">
-    <p class="num rv">07<span> / 13</span></p>
+    <p class="num rv">08<span> / 14</span></p>
     <p class="k rv">Architecture<span class="sl">/</span>Équipement de santé</p>
     <h2 class="t rv">Polyclinique</h2>
     <span class="rule"></span>
     <p class="txt rv">De part et d’autre du panneau ajouré, les angles vitrés relient les cinq étages. En pied de façade, un auvent signale l’entrée.</p>
     <figure class="detail"><div class="ph" data-zoom><img src="/portfolio/img/polyclinique-detail.jpg" width="900" height="703" alt="Polyclinique — détail de façade" loading="lazy" decoding="async" style="object-position:50% 36%"></div><figcaption class="rv">Détail de façade</figcaption></figure>
+    <p class="note rv">Vue principale en perspective</p>
   </div>
 </article>
 
@@ -779,7 +833,7 @@ body.toc-open .toc-foot{transition-delay:.2s}
       <figure><div class="dw box" data-zoom><img src="/portfolio/img/plan-niveau-5.jpg" width="520" height="309" alt="Niveau E — direction et enseignement" loading="lazy" decoding="async"></div><figcaption class="tag"><b>E</b>Direction et enseignement</figcaption></figure>
       <figure><div class="dw box" data-zoom><img src="/portfolio/img/plan-niveau-6.jpg" width="494" height="311" alt="Niveau F — réunion et locaux techniques" loading="lazy" decoding="async"></div><figcaption class="tag"><b>F</b>Réunion et locaux techniques</figcaption></figure>
     </div>
-    <p class="note sh-note rv">La dernière vue présente un niveau partiel.</p>
+    <p class="note sh-note rv">Le plan F présente un niveau partiel.</p>
   </div>
 </section>
 
@@ -798,7 +852,7 @@ body.toc-open .toc-foot{transition-delay:.2s}
     <img src="/portfolio/img/palmes-1536.jpg" srcset="/portfolio/img/palmes-768.jpg 768w, /portfolio/img/palmes-1536.jpg 1536w" sizes="100vw" width="1536" height="1024" alt="Villa des Palmes, vue d’ambiance" loading="lazy" decoding="async" style="object-position:50% 51%">
   </div>
   <div class="wrap cv0-meta">
-    <div><p class="num rv">08<span> / 13</span></p><p class="k rv">Étude de conception<span class="sl">/</span>Habitat et jardin</p><h2 class="t xl rv">Villa des Palmes</h2></div>
+    <div><p class="num rv">09<span> / 14</span></p><p class="k rv">Étude de conception<span class="sl">/</span>Habitat et jardin</p><h2 class="t xl rv">Villa des Palmes</h2></div>
     <div><p class="lead rv">Le mur bas protège le séjour côté rue. En retrait, le vitrage s’ouvre sur un jardin que l’on retrouve depuis le canapé.</p><p class="note rv">Visualisation d’intention</p></div>
   </div>
 </article>
@@ -822,7 +876,7 @@ body.toc-open .toc-foot{transition-delay:.2s}
 <!-- Maison Patio -->
 <article class="cv1" id="patio" data-now="III — Études de conception">
   <div class="cv1-txt">
-    <p class="num rv">09<span> / 13</span></p>
+    <p class="num rv">10<span> / 14</span></p>
     <p class="k rv">Étude de conception</p>
     <p class="kind rv">Maison sur cour</p>
     <h2 class="t xl rv">Maison<br>Patio</h2>
@@ -863,7 +917,7 @@ body.toc-open .toc-foot{transition-delay:.2s}
     <img src="/portfolio/img/sable-1536.jpg" srcset="/portfolio/img/sable-768.jpg 768w, /portfolio/img/sable-1536.jpg 1536w" sizes="100vw" width="1536" height="1024" alt="Appartement Sable, vue d’ambiance" loading="lazy" decoding="async" style="object-position:50% 51%">
   </div>
   <div class="wrap cv0-meta">
-    <div><p class="num rv">10<span> / 13</span></p><p class="k rv">Étude de conception<span class="sl">/</span>Cuisine et séjour</p><h2 class="t xl rv">Appartement Sable</h2></div>
+    <div><p class="num rv">11<span> / 14</span></p><p class="k rv">Étude de conception<span class="sl">/</span>Cuisine et séjour</p><h2 class="t xl rv">Appartement Sable</h2></div>
     <div><p class="lead rv">Le comptoir rapproche la cuisine du salon. Dans son prolongement, le canapé prend la lumière de la baie.</p><p class="note rv">Visualisation d’intention</p></div>
   </div>
 </article>
@@ -903,7 +957,7 @@ body.toc-open .toc-foot{transition-delay:.2s}
     <img src="/portfolio/img/sauge-1536.jpg" srcset="/portfolio/img/sauge-768.jpg 768w, /portfolio/img/sauge-1536.jpg 1536w" sizes="(max-width:900px) 100vw, 66vw" width="1536" height="1024" alt="Cuisine Sauge, vue d’ambiance" loading="lazy" decoding="async" style="object-position:48% 50%">
   </div>
   <div class="cv1-txt">
-    <p class="num rv">11<span> / 13</span></p>
+    <p class="num rv">12<span> / 14</span></p>
     <p class="k rv">Étude de conception</p>
     <p class="kind rv">Menuiserie intérieure</p>
     <h2 class="t xl rv">Cuisine<br>Sauge</h2>
@@ -951,7 +1005,7 @@ body.toc-open .toc-foot{transition-delay:.2s}
 <!-- Suite Reflets -->
 <article class="cv1" id="reflets" data-now="III — Études de conception">
   <div class="cv1-txt">
-    <p class="num rv">12<span> / 13</span></p>
+    <p class="num rv">13<span> / 14</span></p>
     <p class="k rv">Étude de conception</p>
     <p class="kind rv">Salle d’eau</p>
     <h2 class="t xl rv">Suite<br>Reflets</h2>
@@ -981,7 +1035,7 @@ body.toc-open .toc-foot{transition-delay:.2s}
     <img src="/portfolio/img/terre-1536.jpg" srcset="/portfolio/img/terre-768.jpg 768w, /portfolio/img/terre-1536.jpg 1536w" sizes="100vw" width="1536" height="1024" alt="Terre d’Eau, vue d’ambiance" loading="lazy" decoding="async" style="object-position:50% 51%">
   </div>
   <div class="wrap cv0-meta">
-    <div><p class="num rv">13<span> / 13</span></p><p class="k rv">Étude de conception<span class="sl">/</span>Salle de bains</p><h2 class="t xl rv">Terre d’Eau</h2></div>
+    <div><p class="num rv">14<span> / 14</span></p><p class="k rv">Étude de conception<span class="sl">/</span>Salle de bains</p><h2 class="t xl rv">Terre d’Eau</h2></div>
     <div><p class="lead rv">Le mur de terre cuite réunit la douche et la baignoire. La lumière rasante fait ressortir le relief de la surface.</p><p class="note rv">Visualisation d’intention</p></div>
   </div>
 </article>
@@ -989,7 +1043,7 @@ body.toc-open .toc-foot{transition-delay:.2s}
   <div class="wrap">
     <header class="sh-head"><p class="k rv">Terre d’Eau<span class="sl">/</span>Plan et volumes</p><h3 class="t rv">Le bain et la douche</h3><span class="rule"></span></header>
     <div class="g-terre">
-      <figure><div class="dw" data-zoom><img src="/portfolio/img/terre-a.jpg" width="918" height="662" alt="Terre d’Eau — plan de la salle de bains" loading="lazy" decoding="async"></div><figcaption class="tag"><b>A</b>Plan de la salle de bains</figcaption><p class="dim rv">3,79 × 2,50 m</p></figure>
+      <figure><div class="dw" data-zoom><img src="/portfolio/img/terre-a.jpg" width="918" height="662" alt="Terre d’Eau — plan de la salle de bains" loading="lazy" decoding="async"></div><figcaption class="tag"><b>A</b>Plan de la salle de bains</figcaption><p class="dim rv">Dimensions indicatives · 3,79 × 2,50 m</p></figure>
       <div class="col">
         <figure><div class="dw" data-zoom><img src="/portfolio/img/terre-b.jpg" width="470" height="481" alt="Terre d’Eau — baignoire et douche" loading="lazy" decoding="async"></div><figcaption class="tag"><b>B</b>Baignoire et douche</figcaption></figure>
         <figure><div class="dw" data-zoom><img src="/portfolio/img/terre-c.jpg" width="470" height="507" alt="Terre d’Eau — vasque et paroi vitrée" loading="lazy" decoding="async"></div><figcaption class="tag"><b>C</b>Vasque et paroi vitrée</figcaption></figure>
