@@ -132,6 +132,8 @@ input:focus{outline:none;border-color:var(--rust);background:rgba(236,229,218,.0
     }).then(function(plain){
       try{ sessionStorage.setItem('decoba-visite',id+':'+keyHex); }catch(e){}
       var html=new TextDecoder().decode(plain);
+      /* Visite « en dossier » : le lecteur reçoit la clé pour déchiffrer ses images à la demande. */
+      html=html.replace('<!--DECOBA-CLE-->','<script>window.__DECOBA={id:"'+id+'",key:"'+keyHex+'"};<\/script>');
       document.open(); document.write(html); document.close();
     });
   }
