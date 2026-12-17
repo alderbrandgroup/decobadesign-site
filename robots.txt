@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://decobadesign.com/sitemap.xml
